@@ -77,8 +77,10 @@ I build practical AI systems, computer vision pipelines, and full-stack web appl
 ### 📊 GitHub Activity
 
 <div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=lavishaoberoi&show_icons=true&hide_border=true&title_color=0B1F3A&icon_color=1E3A5F&text_color=2C3E50&bg_color=FFFFFF" alt="GitHub Stats" />
+<!--
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=lavishaoberoi&show_icons=true&hide_border=true&title_color=0B1F3A&icon_color=1E3A5F&text_color=2C3E50&bg_color=FFFFFF" alt="GitHub Stats" /> 
+-->
+  
 <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavishaoberoi&layout=compact&hide_border=true&title_color=0B1F3A&text_color=2C3E50&bg_color=FFFFFF" alt="Top Languages" />
 
 </div>
