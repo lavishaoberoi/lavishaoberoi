@@ -19,6 +19,7 @@ I build practical AI systems, computer vision pipelines, and full-stack web appl
 
 - 🎓 **Pursuing B.Tech in Computer Science & Engineering (AI & ML)** at SGT University *(Class of 2028)*
 - 🏆 **1st Place Winner** at *Detectify — Pradarshan 5.0* for satellite imagery rooftop detection using YOLOv8m
+- 🥇**1st Place Winner** at the *Samatrix Hackathon* (SGT University)- built interactive dashboards and data visualizations (Python| Power BI)
 - 🔬 **Currently exploring** agentic workflows, automated ML pipelines, and real-time computer vision deployment
 
 ---
@@ -63,9 +64,10 @@ I build practical AI systems, computer vision pipelines, and full-stack web appl
 
 ### 🏅 Experience, Hackathons & Recognition
 
-- **Market Research Intern** — Talking Crooks IT Pvt. Ltd. *(Jun – Aug 2026)* — Analyzed 10 business categories & 20 companies
+- **AI & Cloud Intern** — *IBM SkillsBuild (with Edunet Foundation & AICTE)*  
+  Completed a one-month internship focused on applied Artificial Intelligence and Cloud fundamentals.
+- **Market Research Intern| UI-UX Developer** — Talking Crooks IT Pvt. Ltd. *(Jun – Aug 2026)* — Analyzed 10 business categories & 20 companies
 - **Cybersecurity Virtual Intern** — Deloitte via Forage *(Nov 2025)* — Tableau dashboards, data classification & web log forensics
-- **1st Place Winner** — Detectify, Pradarshan 5.0 *(Apr 2026)*
 - **Participant** — ISRO Bharatiya Antariksh Hackathon *(BAH 2026)*
 - **Competitor** — Sprint4Good AI Hackathon, IIT Delhi *(Jan 2026 · Nasscom Foundation & Cisco thingQbator)*
 - **Continuous Learning** — NPTEL · IIRS-ISRO Nodal Centre · Google Cloud Gen AI Academy · IBM SkillsBuild · Kaggle
