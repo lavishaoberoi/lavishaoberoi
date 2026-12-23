@@ -19,7 +19,7 @@ I build practical AI systems, computer vision pipelines, and full-stack web appl
 
 - 🎓 **Pursuing B.Tech in Computer Science & Engineering (AI & ML)** at SGT University *(Class of 2028)*
 - 🏆 **1st Place Winner** at *Detectify — Pradarshan 5.0* for satellite imagery rooftop detection using YOLOv8m
-- 🥇**1st Place Winner** at the *Samatrix Hackathon* (SGT University)- built interactive dashboards and data visualizations (Python| Power BI)
+- 🥇**1st Place Winner** at the *Samatrix Hackathon* (SGT University)- built interactive dashboards and data visualizations (Python|Power BI)
 - 🔬 **Currently exploring** agentic workflows, automated ML pipelines, and real-time computer vision deployment
 
 ---
