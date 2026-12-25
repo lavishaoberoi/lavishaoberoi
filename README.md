@@ -5,7 +5,7 @@
 **AI & ML Engineer · Full-Stack Builder · Data Science Enthusiast**  
 B.Tech CSE (AI & ML) @ SGT University · Based in Gurugram, India
 
-[![Website](https://img.shields.io/badge/DiagramAI-Live_App-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white)](https://diagram-ai-final.vercel.app/)
+<!--[![Website](https://img.shields.io/badge/DiagramAI-Live_App-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white)](https://diagram-ai-final.vercel.app/)-->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lavisha-oberoi/)
 [![Email](https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oberoilavisha28@gmail.com)
 
@@ -29,8 +29,8 @@ I build practical AI systems, computer vision pipelines, and full-stack web appl
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **[DiagramAI](https://diagram-ai-final.vercel.app/)** | AI-powered diagram generator supporting 15 diagram types, 2D SVG & 3D WebGL rendering, editable templates, multi-format exports, and client-side IndexedDB persistence. | `Python` `Streamlit` `Vercel` `IndexedDB` | [Live Demo](https://diagram-ai-final.vercel.app/) |
-| **SteelSight AI** | Full-stack industrial steel surface defect detection app with inspection analytics, pass/fail reporting, and generalizable detection pipelines. | `Python` `FastAPI` `Computer Vision` |  [Live Demo](https://steelsight-ai-theta.vercel.app/) |
-| **Detectify — Pradarshan 5.0** | 🥇 **1st Place Winner.** Satellite imagery rooftop detection model engineered for high-precision aerial object segmentation. | `YOLOv8m` `Python` `OpenCV` | — |
+| **[SteelSight-AI](https://steelsight-ai-theta.vercel.app/)** | Full-stack industrial steel surface defect detection app with inspection analytics, pass/fail reporting, and generalizable detection pipelines. | `Python` `FastAPI` `Computer Vision` |  [Live Demo](https://steelsight-ai-theta.vercel.app/) |
+
 
 ---
 
